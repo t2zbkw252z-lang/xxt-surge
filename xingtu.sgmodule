@@ -3,7 +3,7 @@
 #!author=DSH
 
 [Script]
-xingtu_vip = type=http-response,pattern=^https?://[^/]*retouchpics\.com/.*,requires-body=true,max-size=-1,binary-body-mode=1,timeout=30,script-path=https://raw.githubusercontent.com/t2zbkw252z-lang/xxt-surge/main/xingtu.js
+xingtu_vip = type=http-response,pattern=^https?://[^/]*(?:retouchpics\.com|ulikecam\.com)/.*,requires-body=true,max-size=-1,binary-body-mode=1,timeout=30,script-path=https://raw.githubusercontent.com/t2zbkw252z-lang/xxt-surge/main/xingtu.js
 
 [MITM]
 hostname = %APPEND%, *.snssdk.com, *.byteimg.com, *.bytedance.com, *.bytednsdoc.com, *.pstatp.com, *.amemv.com, *.douyinpic.com, *.douyinvod.com, *.kajicam.com, *.retouch.mobi

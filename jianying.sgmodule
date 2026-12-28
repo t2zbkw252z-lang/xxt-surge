@@ -3,7 +3,7 @@
 #!author=DSH（参考 yqc007/Hausd0rff 的 VideoFusionVipCrack.js）
 
 [Script]
-jianying_vip = type=http-request,pattern=^https?://[^/]*(?:commerce-api|api\d*-[a-z0-9]+|lv-api)[^/]*\.(?:faceu\.mobi|ulikecam\.com)/,max-size=-1,timeout=30,script-path=https://raw.githubusercontent.com/t2zbkw252z-lang/xxt-surge/main/jianying.js
+jianying_vip = type=http-request,pattern=^https?://[^/]*\.faceu\.mobi/
 
 [MITM]
 hostname = %APPEND%, *.faceu.mobi, *.ulikecam.com
